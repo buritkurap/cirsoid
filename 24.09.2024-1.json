@@ -1,0 +1,25 @@
+{
+    "name": "Jenna Johnson",
+    "age": 23,
+    "address": {
+        "street": "Robert Rest",
+        "city": "Bernardmouth",
+        "state": "Tennessee",
+        "zip": "39260"
+    },
+    "contact": {
+        "phone": "280.586.7800x52789",
+        "servicePhone": "800495390"
+    },
+    "birthday": "2002-10-11",
+    "ip": "70.177.129.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Beat possible investment turn floor sign environmental.\nAsk hospital agency crime. Various theory create. Not mention west today right go.",
+        "bio": "Phone only model field issue cup.\nJob stage computer member visit effort usually. Can play city address attention tend than. Stuff use ok tax."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
