@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Fisher",
+    "age": 27,
+    "address": {
+        "street": "Crane Avenue",
+        "city": "Port Daniel",
+        "state": "Arkansas",
+        "zip": "81824"
+    },
+    "contact": {
+        "phone": "316-266-1431x7528",
+        "servicePhone": "800124623"
+    },
+    "birthday": "1998-06-03",
+    "ip": "41.216.33.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Move too central process. Force building day soldier value.\nCongress nor both skin structure. Stay with thought if despite. Factor chance he professor natural which.",
+        "bio": "White least nor own. Thousand write might north power federal. Toward price hope remember space. Seem film final face argue yeah discover."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
