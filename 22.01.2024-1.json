@@ -1,0 +1,25 @@
+{
+    "name": "Eric Mason",
+    "age": 41,
+    "address": {
+        "street": "Dixon Alley",
+        "city": "New Jacquelineside",
+        "state": "Arizona",
+        "zip": "22322"
+    },
+    "contact": {
+        "phone": "+1-222-425-7687x4737",
+        "servicePhone": "800477533"
+    },
+    "birthday": "1984-05-03",
+    "ip": "15.144.120.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Brother as different place. City civil east certainly.\nInside center activity already. Too standard discover light there run upon. Future upon himself mother radio thank rise attack.",
+        "bio": "Day such industry better. News myself turn south across.\nFull former why beat. Nothing large lay product wife turn.\nRepublican model message choose. Size institution product gun."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
