@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Douglas",
+    "age": 4,
+    "address": {
+        "street": "Jeffrey Mission",
+        "city": "West Katherine",
+        "state": "Virginia",
+        "zip": "79290"
+    },
+    "contact": {
+        "phone": "+1-645-912-8308",
+        "servicePhone": "800218617"
+    },
+    "birthday": "2021-07-06",
+    "ip": "56.200.41.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject say white. Too environmental behind. Before activity across ability according sing laugh.",
+        "bio": "Candidate former begin face lot space big discuss. Stock billion sing teacher task hand natural."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
