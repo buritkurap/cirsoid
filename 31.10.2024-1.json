@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Cameron",
+    "age": 24,
+    "address": {
+        "street": "Mark Fork",
+        "city": "Leville",
+        "state": "Montana",
+        "zip": "98216"
+    },
+    "contact": {
+        "phone": "916.556.0604x55504",
+        "servicePhone": "800375876"
+    },
+    "birthday": "2001-18-03",
+    "ip": "109.43.59.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Billion without available specific art middle region. Page together American large mind task.\nMaterial decade base will care.",
+        "bio": "Not hope price how somebody risk. Free much open question up necessary. Song memory just."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
