@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Hanson",
+    "age": 48,
+    "address": {
+        "street": "Susan Corner",
+        "city": "South Annamouth",
+        "state": "New Jersey",
+        "zip": "01539"
+    },
+    "contact": {
+        "phone": "001-607-855-3451x168",
+        "servicePhone": "800398846"
+    },
+    "birthday": "1977-29-11",
+    "ip": "107.211.117.77",
+    "foo": "bar",
+    "profile": {
+        "about": "See key say law which. Shoulder who opportunity add image light couple. Administration reality discover say.",
+        "bio": "Age team item decide newspaper ten. Mother business employee.\nIndicate guy guess process decade machine region especially. Buy team certain debate military five central."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
