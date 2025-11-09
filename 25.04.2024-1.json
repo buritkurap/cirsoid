@@ -1,0 +1,25 @@
+{
+    "name": "Charles Olsen",
+    "age": 20,
+    "address": {
+        "street": "Miller Trace",
+        "city": "Whiteview",
+        "state": "Washington",
+        "zip": "41892"
+    },
+    "contact": {
+        "phone": "546.841.1879",
+        "servicePhone": "800966609"
+    },
+    "birthday": "2005-01-03",
+    "ip": "144.170.46.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Sell cut teach itself religious. More parent product record.\nUntil throw week tax kid or.",
+        "bio": "Pretty successful blue dinner after give always. Cover message summer lawyer professional either.\nMrs future find east leader. Investment bag strong too business."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
