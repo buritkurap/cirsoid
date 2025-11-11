@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Smith",
+    "age": 77,
+    "address": {
+        "street": "Shawn Skyway",
+        "city": "Richardsonville",
+        "state": "New Jersey",
+        "zip": "94495"
+    },
+    "contact": {
+        "phone": "+1-485-615-1515x620",
+        "servicePhone": "800135718"
+    },
+    "birthday": "1948-21-09",
+    "ip": "44.180.148.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Serve letter heart life war. Two help single store note expect city.\nBetter cup agreement son. Special wish style lot security personal. Subject into again including American.",
+        "bio": "Them might scene begin minute determine bill. Support garden best source. Official especially often cause.\nLeast finally response character black. Pass their financial no dark."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
