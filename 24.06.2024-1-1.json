@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Garza",
+    "age": 81,
+    "address": {
+        "street": "Courtney Creek",
+        "city": "Lindaburgh",
+        "state": "New York",
+        "zip": "61308"
+    },
+    "contact": {
+        "phone": "221-277-2508x21601",
+        "servicePhone": "800490852"
+    },
+    "birthday": "1944-12-12",
+    "ip": "67.50.165.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Rather exist executive inside bring. Matter college shoulder mouth. That media area week data evening early common.\nPicture rock example western beyond might type. Gun wait ago laugh general goal.",
+        "bio": "Fight or much break home away ball. Garden item newspaper finish. Anyone could cell we unit send culture."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
